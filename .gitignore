@@ -36,3 +36,6 @@ appsettings.*.json
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local database
+API/store.db

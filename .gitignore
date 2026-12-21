@@ -45,3 +45,25 @@ API/store.db-wal
 appsettings.json
 appsettings.json/*
 appsettings.Development.json
+
+# Client build and package output
+/client/**/node_modules/
+/client/**/dist/
+/client/**/dist-ssr/
+/client/**/logs/
+/client/**/*.log
+/client/**/npm-debug.log*
+/client/**/yarn-debug.log*
+/client/**/yarn-error.log*
+/client/**/pnpm-debug.log*
+/client/**/lerna-debug.log*
+/client/**/*.local
+
+# Client editor files
+/client/.vscode/*
+!/client/.vscode/extensions.json
+/client/.idea/
+/client/**/*.ntvs*
+/client/**/*.njsproj
+/client/**/*.sln
+/client/**/*.sw?
